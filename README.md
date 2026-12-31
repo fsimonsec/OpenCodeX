@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/opencodex-banner.jpg" alt="OpenCodeX — neon purple terminal app icon in a futuristic developer workspace" width="100%" />
+  <img src="assets/opencodex-banner.svg" alt="OpenCodeX — neon purple terminal app icon in a futuristic developer workspace" width="100%" />
   <h1>OpenCodeX</h1>
   <p><strong>Your local OpenCode assistant, right inside Chrome.</strong></p>
   <p>
@@ -8,8 +8,6 @@
     <img alt="OpenCodeX version" src="https://img.shields.io/badge/release-1.3.21-9333ea?style=for-the-badge" />
   </p>
   <p>
-    <a href="https://github.com/fsimonsec/OpenCodeX/raw/refs/heads/main/OpenCodeX-1.3.21.zip"><strong>Download OpenCodeX v1.3.21</strong></a>
-    ·
     <a href="https://github.com/fsimonsec/OpenCodeX/issues">Report a problem</a>
   </p>
 </div>
@@ -38,7 +36,9 @@ OpenCodeX is a Chrome side-panel extension that connects to your local [OpenCode
 
 ### 1. Download and extract
 
-Download [OpenCodeX v1.3.21](https://github.com/fsimonsec/OpenCodeX/raw/refs/heads/main/OpenCodeX-1.3.21.zip) and extract the archive to a permanent folder. Keep the extracted folder in place after installing the extension.
+Download the **OpenCodeX v1.3.21 ZIP package** and extract it to a permanent folder. The package contains the extension directory and platform setup scripts. Keep the extracted folder in place after installing the extension.
+
+> The ZIP package is distributed separately from this documentation repository. See the project maintainer's release/package announcement for the downloadable archive.
 
 ### 2. Configure OpenCode CORS
 
